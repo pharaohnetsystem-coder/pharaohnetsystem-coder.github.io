@@ -84,6 +84,12 @@ p{margin:.6rem 0}
 .card h3{margin:0 0 .45rem;font-size:1.3rem;font-weight:700}
 .card p{margin:0;font-size:1rem}
 
+/* platform starts */
+.starts{display:grid;grid-template-columns:1fr;gap:1rem;margin:1.2rem 0 .4rem;text-align:left}
+@media (min-width:640px){.starts{grid-template-columns:1fr 1fr 1fr}}
+.starts .st{font-weight:700;font-size:1.05rem;margin:0 0 .3rem}
+.starts .card p{margin:0}
+
 /* what you get */
 .get{list-style:none;margin:.8rem 0;padding:0}
 .get li{
@@ -118,6 +124,7 @@ footer{background:var(--ink);color:var(--cream);margin-top:2.6rem;padding:1.5rem
 footer .f-tag{font-weight:600;margin:.2rem 0}
 footer p{margin:.25rem 0;font-size:.95rem}
 footer .gold{color:var(--gold)}
+footer a{color:var(--gold)}
 
 @media (max-width:520px){
   .hero h1{font-size:2.35rem}
@@ -179,7 +186,7 @@ footer .gold{color:var(--gold)}
       <li><b>AI helpers on your own machines.</b> They live on your computer and work for you, not in a data centre somewhere.</li>
       <li><b>Your data stays yours.</b> Your files and chats live on your island's machines.</li>
       <li><b>Room to grow.</b> Your other devices can join your island — and so can your friends, on theirs or as guests on yours.</li>
-      <li><b>A simple start.</b> All you need is one Windows computer.</li>
+      <li><b>A simple start.</b> All you need is one Windows computer today — Mac and Linux starts are on their way.</li>
     </ul>
   </section>
 
@@ -198,6 +205,23 @@ footer .gold{color:var(--gold)}
         <p><span class="who">Benben says:</span> This invite starts your very own island, with you as its admin. It gives you no account and no access to anyone else's island — yours is yours. I'll be there to help you set it up.</p>
       </div>
     </div>
+    <div class="starts">
+      <div class="card global">
+        <h3>Windows</h3>
+        <p class="st">Ready now</p>
+        <p>The start below works today — this is the one to use.</p>
+      </div>
+      <div class="card">
+        <h3>Mac</h3>
+        <p class="st">Coming</p>
+        <p>The Mac start is on its way — it isn't ready yet.</p>
+      </div>
+      <div class="card">
+        <h3>Linux</h3>
+        <p class="st">Coming</p>
+        <p>The Linux start is on its way — it isn't ready yet.</p>
+      </div>
+    </div>
     <!-- INVITE-URL: the button below and assets/invite-card.png carry the same
          invite link. Refresh both together with set-invite.py. -->
     <p><a class="btn" href="https://pharaohnet.tailc95d81.ts.net:8443/i/nRu4VcJiBkAG">Start your own island</a></p>
@@ -205,7 +229,6 @@ footer .gold{color:var(--gold)}
     <img class="card-img" src="assets/invite-card.png" alt="A PharaohNet invite card with a QR code: scan it to start your own island">
     <div class="small">
       <p>The button and the card open the invite on PharaohNet's own page, where you can download the program. You need a <b>Windows computer</b> — a phone or tablet can't be an island, so open the invite on the computer to set up.</p>
-      <p>Invite links live for <b>14 days</b>. If this one has expired, ask the person who sent you this page for a fresh one.</p>
     </div>
   </section>
 
@@ -215,6 +238,7 @@ footer .gold{color:var(--gold)}
   <div class="wrap">
     <p class="f-tag">PharaohNet <span class="gold">—</span> Local and Global Ai Network</p>
     <p>Like the sound of it? This page is made to be shared — send it to anyone who'd like an island of their own.</p>
+    <p>Find us at <a href="https://is.gd/PharaohNet">is.gd/PharaohNet</a></p>
   </div>
 </footer>
 
