@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PharaohNet — Local and Global Ai Network</title>
+<meta name="description" content="PharaohNet: a data-centreless AI system. Your own AI island, on your own computer — connected as much, or as little, as you want.">
+<link rel="icon" type="image/png" href="assets/emblem.png">
+<!--
+  LIVE PAGE — published on GitHub Pages.
+  The invite URL below is the page's DEDICATED invite link (minted
+  2026-12-09, labelled "Public Page" in the invite store; it expires
+  2026-12-23). It is separate from the standing link shared with people,
+  so it can be revoked or reminted without touching theirs. Invite codes
+  are shown once at mint time and never stored (the server keeps only the
+  hash). After every remint, run set-invite.py with the new URL to swap
+  the button link and regenerate assets/invite-card.png with
+  PharaohNet's own card generator, then push both files.
+  See ../public-page-report.md.
+-->
+<style>
+@font-face{font-family:'Chakra Petch';font-weight:400;src:url(assets/fonts/chakra-petch-400.woff2) format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:600;src:url(assets/fonts/chakra-petch-600.woff2) format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:700;src:url(assets/fonts/chakra-petch-700.woff2) format('woff2')}
+:root{
+  --cream:#F6E7BC; --cream-soft:#FBF1CF; --ink:#1A1408; --gold:#D3A020; --shade:#2E2312;
+  --gold-dark:#8A6408;
+}
+*{box-sizing:border-box}
+html{margin:0;padding:0}
+body{
+  margin:0;padding:0;background:var(--cream);color:var(--ink);
+  font-family:'Chakra Petch',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:18px;line-height:1.55;
+}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.1rem}
+img{max-width:100%}
+
+/* ---------- hero ---------- */
+.hero{text-align:center;padding:2.6rem 0 1.4rem}
+.hero .emblem{width:156px;height:156px}
+.hero h1{font-size:3rem;font-weight:700;letter-spacing:.01em;margin:.4rem 0 .1rem;line-height:1.05}
+.tagline{font-size:1.22rem;font-weight:600;margin:0 0 1.2rem}
+.hero-line{
+  font-size:1.55rem;font-weight:600;line-height:1.35;margin:0 auto 1rem;max-width:34rem;
+}
+.hero-sub{font-size:1.05rem;margin:0 auto;max-width:32rem}
+.rule{border:0;border-top:3px solid var(--gold);width:7.5rem;margin:1.6rem auto}
+
+/* ---------- benben presenter rows ---------- */
+.guide{display:flex;gap:1rem;align-items:flex-start;margin:1.8rem auto;max-width:40rem;text-align:left}
+.guide img{width:120px;height:120px;flex:0 0 auto}
+.guide .bubble{
+  background:var(--cream-soft);border:2px solid var(--ink);border-radius:14px;
+  padding:.8rem 1rem;position:relative;font-size:1.02rem;
+}
+.guide .bubble::before{
+  content:"";position:absolute;left:-11px;top:34px;width:18px;height:18px;
+  background:var(--cream-soft);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);
+  transform:rotate(45deg);
+}
+.guide .bubble p{margin:0}
+.guide .bubble .who{font-weight:700}
+
+/* ---------- manifesto ---------- */
+.manifesto{background:var(--ink);color:var(--cream);padding:2.6rem 0;margin:2.4rem 0}
+.manifesto .label{
+  color:var(--gold);font-weight:700;letter-spacing:.22em;font-size:.8rem;text-transform:uppercase;margin:0 0 1rem;
+}
+.manifesto p.big{font-size:1.6rem;font-weight:600;line-height:1.45;margin:0;max-width:38rem}
+
+/* ---------- sections ---------- */
+section{padding:1.2rem 0}
+h2{font-size:1.65rem;font-weight:700;margin:.2rem 0 .8rem;line-height:1.2}
+h2 .bar{display:block;width:4.2rem;border-top:5px solid var(--gold);margin-bottom:.7rem}
+p{margin:.6rem 0}
+.lede{font-size:1.08rem}
+
+/* local / global cards */
+.cards{display:grid;grid-template-columns:1fr;gap:1rem;margin:1.2rem 0 .4rem}
+@media (min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card{border:2.5px solid var(--ink);border-radius:14px;padding:1.1rem 1.15rem;background:var(--cream-soft)}
+.card.global{border-color:var(--gold-dark);box-shadow:0 0 0 2px var(--gold) inset}
+.card h3{margin:0 0 .45rem;font-size:1.3rem;font-weight:700}
+.card p{margin:0;font-size:1rem}
+
+/* what you get */
+.get{list-style:none;margin:.8rem 0;padding:0}
+.get li{
+  padding:.55rem 0 .55rem 1.7rem;position:relative;border-bottom:1px solid rgba(26,20,8,.18);
+}
+.get li:last-child{border-bottom:0}
+.get li::before{
+  content:"";position:absolute;left:.15rem;top:1.02rem;width:.62rem;height:.62rem;
+  background:var(--gold);transform:rotate(45deg);border:1.5px solid var(--ink);
+}
+.get b{font-weight:700}
+
+/* green panel */
+.green{border:2.5px solid var(--gold-dark);border-radius:14px;padding:1.2rem 1.2rem .9rem;background:var(--cream-soft);margin:1rem 0}
+.green h2{margin-top:0}
+
+/* ---------- call to action ---------- */
+.cta{text-align:center;padding:1.6rem 0 .6rem}
+.cta .guide{text-align:left}
+.btn{
+  display:inline-block;background:var(--ink);color:var(--cream);text-decoration:none;
+  font-weight:700;font-size:1.25rem;padding:.95rem 2rem;border-radius:12px;border:3px solid var(--gold);
+  margin:.6rem 0 1.2rem;
+}
+.btn:hover,.btn:focus{background:var(--shade)}
+.cta .card-img{width:330px;max-width:88vw;border-radius:10px}
+.small{font-size:.92rem;max-width:34rem;margin:.9rem auto 0}
+.small p{margin:.45rem 0}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:var(--cream);margin-top:2.6rem;padding:1.5rem 0 1.7rem;text-align:center}
+footer .f-tag{font-weight:600;margin:.2rem 0}
+footer p{margin:.25rem 0;font-size:.95rem}
+footer .gold{color:var(--gold)}
+
+@media (max-width:520px){
+  .hero h1{font-size:2.35rem}
+  .hero-line{font-size:1.32rem}
+  .manifesto p.big{font-size:1.38rem}
+  .guide img{width:84px;height:84px}
+  .guide .bubble::before{top:26px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="emblem" src="assets/emblem.png" alt="The PharaohNet emblem: a gold sun rising over a black pyramid">
+    <h1>PharaohNet</h1>
+    <p class="tagline">Local and Global Ai Network</p>
+    <p class="hero-line">A data-centreless AI system — too dumb to take over the world, yet smart enough to make your life easier.</p>
+    <p class="hero-sub">Your own AI, on your own computer, connected as much — or as little — as you want.</p>
+    <hr class="rule">
+    <div class="guide">
+      <img src="assets/benben.svg" alt="Benben, PharaohNet's little pyramid guide">
+      <div class="bubble">
+        <p><span class="who">Benben says:</span> Hi! I'm Benben. I live inside PharaohNet, and I'll walk you through getting your own island running. It isn't hard — if you can install a program, you can do this.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="manifesto">
+  <div class="wrap">
+    <p class="label">Why PharaohNet exists</p>
+    <p class="big">AI, like every tool, can be used for good or bad. Let's take control of the narrative — use these tools for research to better the planet, not just for selfies.</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section aria-labelledby="how">
+    <h2 id="how"><span class="bar"></span>How it works</h2>
+    <p class="lede">PharaohNet shares and borrows standalone AI power from any device you like, and connects them — to your friends, your family, or even the world. Anyone can put low-level AIs to work efficiently, without having to feed corporate AI.</p>
+    <p>Every PharaohNet setup is an <b>island</b>: your computers and phones, your AI helpers, your rules. When you start yours, you choose how it connects — and you can change your mind any time with one switch.</p>
+    <div class="cards">
+      <div class="card global">
+        <h3>Global</h3>
+        <p>Share and borrow AI power with PharaohNet islands worldwide — power, updates, and bug reports flow both ways.</p>
+      </div>
+      <div class="card">
+        <h3>Local</h3>
+        <p>Share power only between your own and your friends' devices — nothing flows in or out of your island.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="get">
+    <h2 id="get"><span class="bar"></span>What a new island gets</h2>
+    <ul class="get">
+      <li><b>You as admin.</b> Your island, your accounts, your rules — nobody above you.</li>
+      <li><b>AI helpers on your own machines.</b> They live on your computer and work for you, not in a data centre somewhere.</li>
+      <li><b>Your data stays yours.</b> Your files and chats live on your island's machines.</li>
+      <li><b>Room to grow.</b> Your other devices can join your island — and so can your friends, on theirs or as guests on yours.</li>
+      <li><b>A simple start.</b> All you need is one Windows computer.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="green">
+    <div class="green">
+      <h2 id="green"><span class="bar"></span>Let's use AI responsibly</h2>
+      <p>PharaohNet tracks water savings and power usage — and will eventually reward green-power users. AI that runs on the machines people already own doesn't need a new data centre drinking a river — and PharaohNet keeps count.</p>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="start">
+    <h2 id="start"><span class="bar" style="margin-left:auto;margin-right:auto"></span>Start your own island</h2>
+    <div class="guide">
+      <img src="assets/benben.svg" alt="Benben, ready to help">
+      <div class="bubble">
+        <p><span class="who">Benben says:</span> This invite starts your very own island, with you as its admin. It gives you no account and no access to anyone else's island — yours is yours. I'll be there to help you set it up.</p>
+      </div>
+    </div>
+    <!-- INVITE-URL: the button below and assets/invite-card.png carry the same
+         invite link. Refresh both together with set-invite.py. -->
+    <p><a class="btn" href="https://pharaohnet.tailc95d81.ts.net:8443/i/nRu4VcJiBkAG">Start your own island</a></p>
+    <p>…or point your phone camera at the card:</p>
+    <img class="card-img" src="assets/invite-card.png" alt="A PharaohNet invite card with a QR code: scan it to start your own island">
+    <div class="small">
+      <p>The button and the card open the invite on PharaohNet's own page, where you can download the program. You need a <b>Windows computer</b> — a phone or tablet can't be an island, so open the invite on the computer to set up.</p>
+      <p>Invite links live for <b>14 days</b>. If this one has expired, ask the person who sent you this page for a fresh one.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="f-tag">PharaohNet <span class="gold">—</span> Local and Global Ai Network</p>
+    <p>Like the sound of it? This page is made to be shared — send it to anyone who'd like an island of their own.</p>
+  </div>
+</footer>
+
+</body>
+</html>

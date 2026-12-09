@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Benben, a little cyber pyramid with one eye">
+  <style>
+    .body{animation:bob 3.4s ease-in-out infinite;transform-origin:60px 104px}
+    .lid{transform:scaleY(0);transform-origin:60px 56px;animation:blink 5s infinite}
+    .pupil{animation:look 9s ease-in-out infinite}
+    .ring{transform-origin:60px 57px;animation:spin 12s linear infinite}
+    .glow{animation:glow 2.6s ease-in-out infinite}
+    .lamp{animation:lamp 1.6s steps(1) infinite}
+    .scan{animation:scan 4.2s linear infinite;opacity:0}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    @keyframes blink{0%,92%,100%{transform:scaleY(0)}94%,96%{transform:scaleY(1)}}
+    @keyframes look{0%,38%,100%{transform:translateX(0)}45%,60%{transform:translateX(4px)}68%,82%{transform:translateX(-4px)}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes lamp{0%,100%{opacity:1}50%{opacity:.25}}
+    @keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:.7}60%{transform:translateY(52px);opacity:.4}70%,100%{transform:translateY(52px);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.body,.lid,.pupil,.ring,.glow,.lamp,.scan{animation:none}}
+  </style>
+  <ellipse cx="60" cy="112" rx="34" ry="5" fill="#19e6ff" opacity=".22"/>
+  <g class="body">
+    <path d="M43 99v6l-6 4h-5M77 99v6l6 4h5" fill="none" stroke="#7d8aa8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="43" cy="104" r="2.2" fill="#19e6ff"/><circle cx="77" cy="104" r="2.2" fill="#ff3ec8"/>
+    <path d="M60 8 109 94q3 7-5 7H16q-8 0-5-7Z" fill="#1c2238" stroke="#19e6ff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M60 8 109 94q3 7-5 7H78Z" fill="#2c1740"/>
+    <path d="M60 8 109 94q3 7-5 7H78" fill="none" stroke="#ff3ec8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M60 8 74 33l-7-3-7 5-7-5-7 3Z" fill="#f0c445" stroke="#fff0b8" stroke-width="1.5" stroke-linejoin="round"/>
+    <g class="glow" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 91h12l6-7h9M30 79h7l5-6M52 93h10l4-4" stroke="#19e6ff"/>
+      <path d="M98 91H86l-6-7h-8M90 79h-8l-4-5" stroke="#ff3ec8"/>
+    </g>
+    <g fill="#f0c445"><circle cx="49" cy="84" r="2.2"/><circle cx="72" cy="84" r="2.2"/><circle cx="66" cy="89" r="2"/></g>
+    <path d="M33 47h54l6 9-7 15H34l-7-15Z" fill="#070a14" stroke="#f0c445" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="27.500" cy="56" r="3.5" fill="#f0c445"/><circle class="lamp" cx="92.500" cy="56" r="3.5" fill="#ff3ec8"/>
+    <g class="pupil">
+      <circle class="ring" cx="60" cy="57" r="11.5" fill="none" stroke="#19e6ff" stroke-width="2" stroke-dasharray="9 5"/>
+      <circle cx="60" cy="57" r="7.5" fill="#19e6ff"/>
+      <circle cx="60" cy="57" r="3.8" fill="#04121a"/>
+      <circle cx="62.8" cy="54.2" r="2" fill="#fff"/>
+    </g>
+    <rect class="scan" x="35" y="45" width="50" height="2" fill="#19e6ff"/>
+    <path class="lid" d="M35 48.500h50l5 7.500-6 13.500H36L30 56Z" fill="#232b46" stroke="#19e6ff" stroke-width="1.5"/>
+    <path d="M50 77h4v3h4v2h4v-2h4v-3h4" fill="none" stroke="#19e6ff" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>
