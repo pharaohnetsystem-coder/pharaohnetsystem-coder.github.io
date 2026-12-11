@@ -105,6 +105,12 @@ p{margin:.6rem 0}
 /* green panel */
 .green{border:2.5px solid var(--gold-dark);border-radius:14px;padding:1.2rem 1.2rem .9rem;background:var(--cream-soft);margin:1rem 0}
 .green h2{margin-top:0}
+.stats{display:grid;grid-template-columns:1fr;gap:.8rem;margin:1rem 0 .4rem}
+@media (min-width:640px){.stats{grid-template-columns:1fr 1fr 1fr}}
+.stat{border:2px solid var(--ink);border-radius:12px;padding:.8rem .9rem;background:var(--cream)}
+.stat .num{font-size:1.7rem;font-weight:700;line-height:1.15;display:block}
+.stat .cap{font-size:.95rem}
+.green h3{font-size:1.25rem;font-weight:700;margin:1.1rem 0 .3rem}
 
 /* ---------- call to action ---------- */
 .cta{text-align:center;padding:1.6rem 0 .6rem}
@@ -193,7 +199,24 @@ footer a{color:var(--gold)}
   <section aria-labelledby="green">
     <div class="green">
       <h2 id="green"><span class="bar"></span>Let's use AI responsibly</h2>
-      <p>PharaohNet tracks water savings and power usage — and will eventually reward green-power users. AI that runs on the machines people already own doesn't need a new data centre drinking a river — and PharaohNet keeps count.</p>
+      <p>AI that runs on the machines people already own doesn't need a new data centre drinking a river. PharaohNet keeps count — of what it cost to build, and of what it saves every time a job runs on an island instead of in the cloud.</p>
+      <div class="stats">
+        <div class="stat">
+          <span class="num">~116 gallons</span>
+          <span class="cap">of water (440 litres) — our best estimate of what building PharaohNet has used so far, almost all of it cloud AI doing the building.</span>
+        </div>
+        <div class="stat">
+          <span class="num">1.62 gallons</span>
+          <span class="cap">saved so far (6.12 litres) — counted by PharaohNet's own meter, not estimated: real jobs, run on real islands, that never touched a data centre.</span>
+        </div>
+        <div class="stat">
+          <span class="num">~1.4% repaid</span>
+          <span class="cap">of the build's water debt — as of 10 December 2026. The debt is paid once; the savings grow with every job, on every island, forever.</span>
+        </div>
+      </div>
+      <p>The goal is simple: <b>repay the water debt</b> — to have had fun building this, and to end up with something useful. Every island that joins adds its savings without adding a cent to the shared build cost.</p>
+      <h3>Deben — the island credit</h3>
+      <p>PharaohNet has its own credit, called <b>Deben</b> (named for an ancient Egyptian unit of weight). You earn it by lending your machine's spare power to other islands, by running your own AI work on your own machines instead of the cloud, and by doing the network's small jobs — the checking, carrying, and keeping-watch work that keeps islands running. You spend it the other way: borrowing a bigger machine's brain for a hard question, or the fleet's hands for a big job. Everyone earns, everyone spends — nobody is a charity case. Deben is in testing while the first islands prove it out.</p>
     </div>
   </section>
 
